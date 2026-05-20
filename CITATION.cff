@@ -1,0 +1,39 @@
+cff-version: 1.0.1
+message: Please cite this software using these metadata.
+title: CozinhaConecta
+authors:
+  - family-names: Fernandez Mendes
+    given-names: André
+  - family-names: Pimentel Tabatinga
+    given-names: Gabriel
+  - family-names: Macedo de Carvalho
+    given-names: Hugo
+  - family-names: Augusto Pereira do Carmo
+    given-names: Leonardo
+  - family-names: Martins Fonseca da Cruz
+    given-names: Miguel
+  - family-names: Pereira Leite de Melo
+    given-names: Vitor
+  - name-suffix: Professor
+    affiliation: PUC Minas
+    family-names: Silva Tavares
+    given-names: Cleiton
+  - name-suffix: Professor
+    affiliation: PUC Minas
+    family-names: de Macedo Neto
+    given-names: Cristiano
+  - name-suffix: Professor
+    affiliation: PUC Minas
+    family-names: Nery Nascimento
+    given-names: Michelle
+keywords:
+  - Automação de restaurantes
+  - Gestão de pedidos
+  - Food service
+  - Comunicação interna restaurante
+  - Mensagens de voz e texto
+  - Integração salão e cozinha
+repository-code: 
+license: CC-BY-4.0
+version: 1.0.0
+date-released: 2022-07-14

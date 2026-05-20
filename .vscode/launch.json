@@ -1,0 +1,19 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        
+        {
+            "name": "CozinhaConecta",
+            "cwd": "code\\mobile\\CozinhaConecta",
+            "request": "launch",
+            "type": "dart"
+        },
+        {
+            "name": "mobile (Flutter)",
+            "program": "lib/main.dart",
+            "cwd": "code\\mobile\\mobile",
+            "request": "launch",
+            "type": "dart"
+        }
+    ]
+}
